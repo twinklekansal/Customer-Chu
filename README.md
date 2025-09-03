@@ -1,1 +1,1 @@
-# Customer-Chu
+# Customer-Churn-Prediction
